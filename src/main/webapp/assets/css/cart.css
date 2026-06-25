@@ -1,0 +1,60 @@
+/* ===============================
+   CART PAGE STYLES
+================================ */
+
+.cart-section {
+    padding: 50px 7%;
+    min-height: 60vh;
+}
+
+.cart-header {
+    margin-bottom: 40px;
+}
+
+.cart-header h1 {
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+}
+
+.cart-header p {
+    color: #888888;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+}
+
+.cart-content {
+    display: grid;
+    gap: 30px;
+}
+
+.cart-items {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.cart-empty {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cart-empty svg {
+    margin-bottom: 24px;
+}
+
+.cart-empty h3 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    font-family: 'Inter', sans-serif;
+}
+
+.cart-empty p {
+    color: #999999;
+    font-size: 15px;
+    margin-bottom: 28px;
+    font-family: 'Inter', sans-serif;
+}
